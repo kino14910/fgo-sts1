@@ -1,0 +1,87 @@
+{
+  "${modID}:Emiya": {
+    "MOVES": [
+      "伪·螺旋剑",
+      "干将·莫邪",
+      "无限剑制",
+      "投影",
+      "炽天覆七重圆环",
+      "鹤翼三连",
+      "幻想崩坏"
+    ],
+    "NAME": "卫宫",
+    "DIALOG": [
+      "就是那里！",
+      "干将，莫邪！",
+      "",
+      "投影，开始！",
+      "炽天覆七重圆环",
+      "鹤翼三连！",
+      "幻想崩坏！"
+    ]
+  },
+  "${modID}:FaerieKnightGawain": {
+    "MOVES": [
+      ""
+    ],
+    "NAME": "妖精骑士高文",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:FaerieKnightLancelot": {
+    "MOVES": [
+      "无垢湖光"
+    ],
+    "NAME": "妖精骑士兰斯洛特",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:QueenMorgan": {
+    "MOVES": [
+      "奥克尼之钟啊……！",
+      "风暴应该是这样的！"
+    ],
+    "NAME": "女王摩根",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:CalamityofNorwich": {
+    "MOVES": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "NAME": "诺维奇的灾厄",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:Cernunnos": {
+    "MOVES": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "NAME": "科尔努诺斯",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:Moss": {
+    "MOVES": [
+      "",
+      ""
+    ],
+    "NAME": "苔藓",
+    "DIALOG": [
+      ""
+    ]
+  }
+}

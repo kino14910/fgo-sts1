@@ -1,0 +1,320 @@
+[
+  {
+    "PROPER_NAME": "NP",
+    "NAMES": [
+      "NP",
+      "np"
+    ],
+    "DESCRIPTION": "Noble Phantasm cards require at least #b100% NP to be obtained."
+  },
+  {
+    "PROPER_NAME": "Noble Phantasm",
+    "NAMES": [
+      "noble phantasm",
+      "noble_phantasm",
+      "Noble Phantasm Card"
+    ],
+    "DESCRIPTION": "Noble Phantasm cards are #yRetain and #yExhaust. Noble Phantasm Cards do not join the deck."
+  },
+  {
+    "PROPER_NAME": "Guts",
+    "NAMES": [
+      "guts"
+    ],
+    "DESCRIPTION": "When you would be killed, consume one times of #yUses to survive and restore HP equal to the #yStacks value."
+  },
+  {
+    "PROPER_NAME": "Curse",
+    "NAMES": [
+      "evil curse",
+      "evil_curse",
+      "Evil_Curse",
+      "curse"
+    ],
+    "DESCRIPTION": "At the start of turn, lose HP equal to the number of Evil Curse."
+  },
+  {
+    "PROPER_NAME": "Sunlight",
+    "NAMES": [
+      "sunlight"
+    ],
+    "DESCRIPTION": "At the end of your turn, double your #yVigor. Whenever you play a Attack card, return #yVigor."
+  },
+  {
+    "PROPER_NAME": "Abyss of Death",
+    "NAMES": [
+      "abyss of death",
+      "abyss_of_death"
+    ],
+    "DESCRIPTION": "Gain #b1 Strength during duration. When you would next die, heal HP instead and deal #yDouble #yDamage next turn."
+  },
+  {
+    "PROPER_NAME": "Waterside",
+    "NAMES": [
+      "waterside"
+    ],
+    "DESCRIPTION": "At the start of turn, you and all enemies gain #yBlock equal to its stack count."
+  },
+  {
+    "PROPER_NAME": "Defense Up",
+    "NAMES": [
+      "defense up",
+      "defense_up"
+    ],
+    "DESCRIPTION": "Reduce the next time damage taken. At the end of each turn, reduce #b1."
+  },
+  {
+    "PROPER_NAME": "Overcharge",
+    "NAMES": [
+      "overcharge"
+    ],
+    "DESCRIPTION": "Gain a effect for every #b100% NP. Up to gain #b5 effects at once."
+  },
+  {
+    "PROPER_NAME": "Evasion",
+    "NAMES": [
+      "evasion"
+    ],
+    "DESCRIPTION": "Prevent you would be attacked."
+  },
+  {
+    "PROPER_NAME": "Invincibility",
+    "NAMES": [
+      "invincibility"
+    ],
+    "DESCRIPTION": "Prevent you would lose HP."
+  },
+  {
+    "PROPER_NAME": "Anti-Purge Defense",
+    "NAMES": [
+      "anti-purge defense",
+      "anti-purge_defense"
+    ],
+    "DESCRIPTION": "Prevent you would lose HP. When you Prevent, heal #b5 #yHP."
+  },
+  {
+    "PROPER_NAME": "Ignore Defense",
+    "NAMES": [
+      "ignore defense",
+      "ignore_defense"
+    ],
+    "DESCRIPTION": "At the start of your turn, remove all Block to ALL enemies."
+  },
+  {
+    "PROPER_NAME": "Blessing of Kur",
+    "NAMES": [
+      "blessing of kur",
+      "blessing_of_kur"
+    ],
+    "DESCRIPTION": "Your next #yKur #yKigal #yIrkalla gain additional buffs: gain #b3 #yStrength and #yArtifact."
+  },
+  {
+    "PROPER_NAME": "NP Damage",
+    "NAMES": [
+      "np damage",
+      "np_damage",
+      "NP_Damage"
+    ],
+    "DESCRIPTION": "NP Damage adds additional damage to Noble Phantasm attacks."
+  },
+  {
+    "PROPER_NAME": "Cooldown",
+    "NAMES": [
+      "cooldown"
+    ],
+    "DESCRIPTION": "You cannot play for cooldown turns."
+  },
+  {
+    "PROPER_NAME": "Command Spell",
+    "NAMES": [
+      "command spell",
+      "command_spell",
+      "command_spells"
+    ],
+    "DESCRIPTION": "Choose: heal #b30 HP or gain #b100% NP if you use #b1 #yCommand #ySpell."
+  },
+  {
+    "PROPER_NAME": "Heroic King",
+    "NAMES": [
+      "heroic king",
+      "heroic_king"
+    ],
+    "DESCRIPTION": "Whenever you deal #yCritical damage if you have Heroic King, gain #b1 Heroic King. Deal damage again for each Heroic King."
+  },
+  {
+    "PROPER_NAME": "NP Rate",
+    "NAMES": [
+      "np rate",
+      "np_rate"
+    ],
+    "DESCRIPTION": "NP gained from playing cards or taking damage is increased by #b100%."
+  },
+  {
+    "PROPER_NAME": "Star",
+    "NAMES": [
+      "star",
+      "stars",
+      "Stars"
+    ],
+    "DESCRIPTION": "When you have at least #b10 Crit Stars, non-#yNoble Phantasm attack cards deal #b100% more damage and consume #b10 Crit Stars when played."
+  },
+  {
+    "PROPER_NAME": "Critical Damage",
+    "NAMES": [
+      "Critical_Damage",
+      "CriticalDamage"
+    ],
+    "DESCRIPTION": "Further increases #yCritical Hit damage."
+  },
+  {
+    "PROPER_NAME": "Ignores Invincibility",
+    "NAMES": [
+      "ignores invincibility",
+      "ignores_invincibility"
+    ],
+    "DESCRIPTION": "Remove all #yBlock, #yPlated #yArmor, #yMetallicize and #yIntangible from the enemy and deal that times +1 damage."
+  },
+  {
+    "PROPER_NAME": "Seven Beast Crowns",
+    "NAMES": [
+      "seven beast crowns",
+      "seven_beast_crowns"
+    ],
+    "DESCRIPTION": "Gain #b3 #yThorns, #b4 #yPlated #yArmor, #b4 #yRegen, [E] and draw #b1 addition card each turn, #b1 #yIntangible and #b2 #yArtifact."
+  },
+  {
+    "PROPER_NAME": "Ignores Invincibility",
+    "NAMES": [
+      "ignores invincibility",
+      "ignores_invincibility"
+    ],
+    "DESCRIPTION": "Remove all #yBlock, #yPlated #yArmor, #yMetallicize and #yIntangible from the enemy."
+  },
+  {
+    "PROPER_NAME": "Terror",
+    "NAMES": [
+      "terror"
+    ],
+    "DESCRIPTION": "Has a chance to be #yStunned for 1 turn."
+  },
+  {
+    "PROPER_NAME": "Stun",
+    "NAMES": [
+      "stun"
+    ],
+    "DESCRIPTION": "Inflicts Stun on enemies who are not already stunned."
+  },
+  {
+    "PROPER_NAME": "vs. Terror Damage +",
+    "NAMES": [
+      "vs. terror damage",
+      "vs_terror_damage",
+      "Vs_Terror_Damage"
+    ],
+    "DESCRIPTION": "This turn, deal extra damage to enemies afflicted with Terror."
+  },
+  {
+    "PROPER_NAME": "vs. Curse Damage +",
+    "NAMES": [
+      "vs. curse damage",
+      "vs_curse_damage",
+      "Vs_Curse_Damage"
+    ],
+    "DESCRIPTION": "This turn, deal e damage to enemies afflicted with Evil Curse."
+  },
+  {
+    "PROPER_NAME": "Metallicize",
+    "NAMES": [
+      "metallicize"
+    ],
+    "DESCRIPTION": "At the end of your turn, gain #yBlock."
+  },
+  {
+    "PROPER_NAME": "Combust",
+    "NAMES": [
+      "combust"
+    ],
+    "DESCRIPTION": "At the start of its turn, lose HP equal to the number of Combust."
+  },
+  {
+    "PROPER_NAME": "Defense Down",
+    "NAMES": [
+      "defense down",
+      "defense_down"
+    ],
+    "DESCRIPTION": "Increases damage taken by #b25% for each stack."
+  },
+  {
+    "PROPER_NAME": "Evil Curse",
+    "NAMES": [
+      "evil curse",
+      "evil_curse"
+    ],
+    "DESCRIPTION": "At the start of turn, lose HP equal to the number of Evil Curse."
+  },
+  {
+    "PROPER_NAME": "Eternal Sleep",
+    "NAMES": [
+      "eternal sleep",
+      "eternal_sleep"
+    ],
+    "DESCRIPTION": "Cannot play cards. At the start of your turn, lose 1 stack of Eternal Sleep. When all stacks are lost, die."
+  },
+  {
+    "PROPER_NAME": "Golden Rule",
+    "NAMES": [
+      "golden rule",
+      "golden_rule"
+    ],
+    "DESCRIPTION": "At the end of your turn, gain #yNP equal to the number of stacks."
+  },
+  {
+    "PROPER_NAME": "Stunned",
+    "NAMES": [
+      "stunned"
+    ],
+    "DESCRIPTION": "Cannot act. At the end of its turn, lose 1 stack of Stunned."
+  },
+  {
+    "PROPER_NAME": "TempHP",
+    "NAMES": [
+      "Temporary HP",
+      "Temporary_HP",
+      "Temp_HP",
+      "TempHp"
+    ],
+    "DESCRIPTION": "Temporary HP that exists only during battle (not subject to maximum HP limits). Can be lost as HP."
+  },
+  {
+    "PROPER_NAME": "OverCharge",
+    "NAMES": [
+      "OC"
+    ],
+    "DESCRIPTIONS": "Each stack enhances the Noble Phantasm once. All stacks are lost at the end of the turn."
+  },
+  {
+    "NAMES": [
+      "Death Chance",
+      "DeathChance"
+    ],
+    "DESCRIPTIONS": [
+      "When HP below Death Chance, #rDie。"
+    ]
+  },
+  {
+    "NAMES": [
+      "Pursue"
+    ],
+    "DESCRIPTIONS": [
+      "Pursued creatures take #b25% more damage from Attacks."
+    ]
+  },
+  {
+    "NAMES": [
+      "Shielder Paladin"
+    ],
+    "DESCRIPTIONS": [
+      "The next #yNoble Phantasm is fixed as #yRayProofKyrielight. NL Change #yObscurantWallofChalk to #yTimewornBulletKindling."
+    ]
+  }
+]

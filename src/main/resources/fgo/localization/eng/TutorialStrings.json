@@ -1,0 +1,46 @@
+{
+  "${modID}:CommandSpell": {
+    "TEXT": [
+      " #yNoble Phantasm Release: Gain #b100% #yNoble Phantasm Gauge. NL Activated by using #b1 #yCommand Spell. NL NL ",
+      " #ySpiritron Repair: Restore #b30 HP. NL Activated by using #b1 #yCommand Spell. NL NL ",
+      " #ySpiritron Restoration: Survive fatal damage and restore all HP. NL Gain #b300% #yNoble Phantasm Gauge. NL Activates when you are about to be defeated, consuming #b3 #yCommand Spells. "
+    ],
+    "LABEL": [
+      "Command Spell"
+    ]
+  },
+  "${modID}:NoblePhantasm": {
+    "TEXT": [
+      "When #yNoble Phantasm Gauge reaches #b100%, click to select a Noble Phantasm card to add to your hand, and #rreset your #yNoble Phantasm Gauge. NL NL ",
+      "When #yNoble Phantasm Gauge exceeds #b100%, #yupgrade the selectable #yNoble Phantasm card for each #b100% exceeded."
+    ],
+    "LABEL": [
+      "Noble Phantasm Release"
+    ]
+  },
+  "${modID}:MysticCode": {
+    "TEXT": [
+      "#yShining Accompaniment: Gain !M! fgo:Critical Stars. NL Gain !NP! % fgo:Noble Phantasm Gauge. Cooldown: 8 turns",
+      "#yPure Combination: Gain fgo:Invincible 2 times this turn. Cooldown: 8 turns",
+      "#yHappy Regeneration: Gain 2 Energy. NL Draw 2 cards. Cooldown: 8 turns",
+      "#yPrediction Calculation: Discard 1 card. NL Select 1 card from draw pile and add to your hand. NL Added in Act 2. Cooldown: 8 turns"
+    ],
+    "LABEL": [
+      "Mystic Code"
+    ]
+  },
+  "${modID}:NobleDeckPanelItem": {
+    "TEXT": [
+      "Noble Phantasm Deck",
+      "You can view currently #yunlocked Noble Phantasm cards. More Noble Phantasm cards will be unlocked as you explore the Spire.",
+      "Currently unlocked Noble Phantasm cards."
+    ]
+  },
+  "${modID}:NobleDeckViewScreen": {
+    "TEXT": [
+      "These cards will be retained and removed from combat after being played.",
+      "Return",
+      "Click for details"
+    ]
+  }
+}

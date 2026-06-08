@@ -1,0 +1,35 @@
+package fgo.powers;
+
+import static fgo.FGOMod.makeID;
+
+import com.megacrit.cardcrawl.actions.common.RemoveSpecificPowerAction;
+import com.megacrit.cardcrawl.actions.utility.UseCardAction;
+import com.megacrit.cardcrawl.cards.AbstractCard;
+import com.megacrit.cardcrawl.cards.AbstractCard.CardType;
+import com.megacrit.cardcrawl.cards.DamageInfo;
+import com.megacrit.cardcrawl.cards.DamageInfo.DamageType;
+import com.megacrit.cardcrawl.core.AbstractCreature;
+import com.megacrit.cardcrawl.core.CardCrawlGame;
+import com.megacrit.cardcrawl.localization.PowerStrings;
+
+public class IgnoresInvincibilityPower extends BasePower {
+    public static final String POWER_ID = makeID(IgnoresInvincibilityPower.class.getSimpleName());
+    public static final PowerStrings powerStrings = CardCrawlGame.languagePack.getPowerStrings(POWER_ID);
+
+    public IgnoresInvincibilityPower(AbstractCreature owner, int amount) {
+        super(POWER_ID, PowerType.BUFF, false, owner, amount);
+    }
+    
+    @Override
+    public float atDamageGive(float damage, DamageInfo.DamageType type) {
+        return (type == DamageType.NORMAL && amount > 0) ? damage * (1 + amount) : damage;
+    }
+
+    @Override
+    public void onUseCard(AbstractCard card, UseCardAction action) {
+        if (card.type == CardType.ATTACK) {
+            flash();
+            addToBot(new RemoveSpecificPowerAction(owner, owner, POWER_ID));
+        }
+    }
+}

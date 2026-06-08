@@ -1,0 +1,30 @@
+package fgo.patches;
+
+import static fgo.utils.ModHelper.addToBot;
+import static fgo.utils.ModHelper.getPowerCount;
+
+import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
+import com.evacipated.cardcrawl.modthespire.lib.SpirePostfixPatch;
+import com.megacrit.cardcrawl.actions.common.ApplyPowerAction;
+import com.megacrit.cardcrawl.cards.DamageInfo;
+import com.megacrit.cardcrawl.characters.AbstractPlayer;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.monsters.AbstractMonster;
+
+import fgo.characters.Master;
+import fgo.powers.StarPower;
+import fgo.powers.StarRatePower;
+
+@SpirePatch(
+    clz = AbstractMonster.class,
+    method = "damage"
+)
+public class CriticalStarPatch {
+    @SpirePostfixPatch
+    public static void Postfix(AbstractMonster __instance, DamageInfo info) {
+        AbstractPlayer p = AbstractDungeon.player;
+        if (p instanceof Master && info.type == DamageInfo.DamageType.NORMAL) {
+            addToBot(new ApplyPowerAction(p, p, new StarPower(p, 1 + getPowerCount(p, StarRatePower.POWER_ID))));
+        }
+    }
+}

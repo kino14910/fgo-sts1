@@ -1,0 +1,87 @@
+{
+  "${modID}:Emiya": {
+    "MOVES": [
+      "Caladbolg Ⅱ",
+      "Kanshou & Bakuya",
+      "Unlimited Blade Works",
+      "Trace On",
+      "Cladding: Svarga",
+      "Crane Wing Three-Connect",
+      "Caladbolg Burst"
+    ],
+    "NAME": "Emiya",
+    "DIALOG": [
+      "There!",
+      "Kanshou, Bakuya!",
+      "",
+      "Trace On!",
+      "This is Cladding: Svarga...",
+      "Crane Wing Three-Connect!",
+      "Caladbolg Burst!"
+    ]
+  },
+  "${modID}:FaerieKnightGawain": {
+    "MOVES": [
+      ""
+    ],
+    "NAME": "Faerie Knight Gawain",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:FaerieKnightLancelot": {
+    "MOVES": [
+      "Innocence Aroundight"
+    ],
+    "NAME": "Faerie Knight Lancelot",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:QueenMorgan": {
+    "MOVES": [
+      "O bell of Orkney!",
+      "Now this is a storm."
+    ],
+    "NAME": "Queen Morgan",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:CalamityofNorwich": {
+    "MOVES": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "NAME": "Calamity of Norwich",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:Cernunnos": {
+    "MOVES": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "NAME": "Cernunnos",
+    "DIALOG": [
+      ""
+    ]
+  },
+  "${modID}:Moss": {
+    "MOVES": [
+      "",
+      ""
+    ],
+    "NAME": "Moss",
+    "DIALOG": [
+      ""
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "${modID}:Example": {
+    "TEXT": [
+      "This is",
+      "an array of Strings."
+    ],
+    "EXTRA_TEXT": [
+      "This is another",
+      "array of Strings."
+    ],
+    "TEXT_DICT": {
+      "This": "Contains pairs of Strings, used to get values based on keys.",
+      "This is a key": "This is a value."
+    }
+  },
+  "${modID}:MidsummerNightDream": {
+    "TEXT": [
+      "Immune"
+    ]
+  },
+  "${modID}:PackMainMenuUI": {
+    "TEXT": [
+      "Mystic Codes or...",
+      "Please make your choice. Note that it will be reset when you exit the game.",
+      "Chaldea(BASIC)",
+      "Halloween Royalty",
+      "Wastehole of the Unsalvageable",
+      "Misaki High School Uniform",
+      "New Year's Attire",
+      "White Christmas",
+      "Summer Street",
+      "Sōya High School Uniform",
+      "True Ether Chaldea Uniform",
+      "Ceremonial New Year",
+      "Tropical Summer",
+      "Fragment of Year 2004",
+      "Memoria of the Far Side of the Moon",
+      "Memoria of Lunar Mare",
+      "Brilliant Summer",
+      "Royal Brand",
+      "Anniversary Blonde",
+      "Chaldea Pathfinder",
+      "Winter Casual",
+      "Arcueid Brunestud ?"
+    ]
+  },
+  "${modID}:NPText": {
+    "TEXT": [
+      "NP",
+      "1) Whenever you play a non-Noble Phantasm cards, For each point of energy spent on it, you gain #b%d%% #yNoble Phantasm Gauge. NL 2) Whenever you are attacked, gain NP equal to half damaged.",
+      "Choose a Noble Phantasm into your hand.",
+      "Unlimited Blade Works: at the start of each turn, choose a copy of Attack from your deck into your hand."
+    ]
+  },
+  "${modID}:BlessedScionAction": {
+    "TEXT": [
+      "Copy"
+    ]
+  },
+  "${modID}:ProofAndRebuttalAction": {
+    "TEXT": [
+      "put on top of your draw pile."
+    ]
+  },
+  "${modID}:TabNamePatch": {
+    "TEXT": [
+      "Noble Phantasm",
+      "FGO Derivative"
+    ]
+  },
+  "${modID}:PictureSelectFgoPatch": {
+    "TEXT": [
+      "Light-Cross",
+      "Starry Trail",
+      "ID: 82330518",
+      "ID: 117839244"
+    ]
+  },
+  "${modID}:AbsNoblePhantasmCard": {
+    "TEXT": [
+      "Insufficient NP."
+    ]
+  },
+  "${modID}:AlterOption": {
+    "TEXT": [
+      "???",
+      "Choose obtain a Noble Phantasm card, Upgrade a random card."
+    ]
+  },
+  "${modID}:AlterOptionEffect": {
+    "TEXT": [
+      "Choose obtain a Noble Phantasm card, Upgrade a random card."
+    ]
+  },
+  "${modID}:CommandSpell": {
+    "TEXT": [
+      "Command Spells have been exhausted."
+    ]
+  },
+  "${modID}:NoblePhantasm": {
+    "TEXT": [
+      "Noble Phantasm has been sealed."
+    ]
+  },
+  "${modID}:FGOConfig": {
+    "TEXT_DICT": {
+      "baseNPPerCost": "NP Gain per Cost",
+      "enableColorlessCards": "Enable Colorless Cards (Requires game restart)",
+      "enablePadoru": "Enable Christmas Easter Egg",
+      "enableFtue": "Enable Ftue",
+      "enableNoCostNoblePhantasm": "Enable No Cost Noble Phantasm (Requires game restart)",
+      "enableEnemies": "Enable Enemies (Requires game restart)",
+      "enableEmiya": "Emiya",
+      "enableCalamityofNorwich": "Calamity of Norwich",
+      "enableCernunnos": "Cernunnos",
+      "enableFaerieKnightGawain": "Faerie Knight Gawain",
+      "enableFaerieKnightLancelot": "Faerie Knight Lancelot",
+      "enableMoss": "Moss",
+      "enableQueenMorgan": "Queen Morgan"
+    }
+  },
+  "${modID}:NobleDeckViewScreen": {
+    "TEXT": [
+      "These cards will be retained and removed from the current battle after they are played.",
+      "Close",
+      "Click to view details"
+    ]
+  },
+  "${modID}:ftue": {
+    "TEXT": [
+      "Characters have #yNoble Phantasm Gauge! NL #yNoble Phantasm Gauge can be gained by taking damage (including blocked damage), or by consuming energy. For each point of energy spent on non-Noble Phantasm cards, you gain #b%d%% #yNoble Phantasm Gauge.",
+      "When the Noble Phantasm Gauge reaches #b100, click the button to use the Noble Phantasm, and the gauge will be emptied. NL When the gauge reaches #b200 or #b300, or when you play a #yNoble Phantasm card, you gain #yNoble #yPhantasm #yCharge #yUp, up to a maximum of #b4 stacks. The Noble Phantasm will be enhanced based on the number of stacks.",
+      "When you deal damage, you gain #yCritical Stars. After reaching #b10 stars, playing an attack card will consume #b10 stars to double the damage.",
+      "If you're in trouble during battle, you can click to use #yCommand Spells to help. #yCommand Spells can only be used #b3 times. If you die without using all #b3, you will consume all 3 Command Spells to revive and gain #b300% #yNoble Phantasm Gauge."
+    ]
+  }
+}

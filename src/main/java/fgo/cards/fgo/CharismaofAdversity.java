@@ -1,0 +1,49 @@
+package fgo.cards.fgo;
+
+import com.megacrit.cardcrawl.actions.AbstractGameAction;
+import com.megacrit.cardcrawl.actions.common.DamageAction;
+import com.megacrit.cardcrawl.cards.AbstractCard;
+import com.megacrit.cardcrawl.cards.DamageInfo;
+import com.megacrit.cardcrawl.characters.AbstractPlayer;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+import com.megacrit.cardcrawl.monsters.AbstractMonster;
+
+import fgo.cards.FGOCard;
+
+public class CharismaofAdversity extends FGOCard {
+    public static final String ID = makeID(CharismaofAdversity.class.getSimpleName());
+
+    public CharismaofAdversity() {
+        super(ID, 1, CardType.ATTACK, CardTarget.ENEMY, CardRarity.RARE);
+        setDamage(6, 3);
+    }
+
+    @Override
+    public void use(AbstractPlayer p, AbstractMonster m) {
+        int lostHealthPercentage = p.maxHealth - p.currentHealth;
+        int extraHits = lostHealthPercentage / 6;
+        addToBot(new DamageAction(m, new DamageInfo(p, damage, damageTypeForTurn), AbstractGameAction.AttackEffect.BLUNT_HEAVY));
+        if (extraHits >= 1) {
+            for (int i = 0; i < extraHits; ++i) {
+                addToBot(new DamageAction(m, new DamageInfo(p, damage, damageTypeForTurn), AbstractGameAction.AttackEffect.BLUNT_HEAVY));
+            }
+        }
+    }
+
+    @Override
+    public void applyPowers() {
+        int lostHealthPercentage = AbstractDungeon.player.maxHealth - AbstractDungeon.player.currentHealth;
+        int extraHits = lostHealthPercentage / 6;
+        if (extraHits >= 1) {
+            rawDescription =  cardStrings.DESCRIPTION + String.format(cardStrings.EXTENDED_DESCRIPTION[0], extraHits);
+        }
+        super.applyPowers();
+        initializeDescription();
+    }
+
+    @Override
+    public void triggerOnGlowCheck() {
+        glowColor = AbstractDungeon.player.maxHealth - AbstractDungeon.player.currentHealth >= 12 ? AbstractCard.GOLD_BORDER_GLOW_COLOR.cpy() : AbstractCard.BLUE_BORDER_GLOW_COLOR.cpy();
+    }
+}
+

@@ -1,0 +1,660 @@
+{
+  "${modID}:PowerID": {
+    "NAME": "Ultimate Power",
+    "DESCRIPTIONS": [
+      "You are Very Cool and Strong."
+    ]
+  },
+  "${modID}:GutsPower": {
+    "NAME": "Guts",
+    "DESCRIPTIONS": [
+      "When you would die, heal #b%1$s HP instead.",
+      "When you would next #b%2$s dies, heal #b%1$s HP instead."
+    ]
+  },
+  "${modID}:UnlimitedPower": {
+    "NAME": "Unlimited Blade Works",
+    "DESCRIPTIONS": [
+      "At the start of each turn, add #b%d random Attack into your hand. It costs #b0 this turn."
+    ]
+  },
+  "${modID}:NextLoseHpPower": {
+    "NAME": "Next Turn Lose HP",
+    "DESCRIPTIONS": [
+      "Next turn, lose #b%d #yHP."
+    ]
+  },
+  "${modID}:NextCureHpPower": {
+    "NAME": "Next Turn Lose HP",
+    "DESCRIPTIONS": [
+      "Next turn, heal #b%d #yHP."
+    ]
+  },
+  "${modID}:DoppelgangerMasterPower": {
+    "NAME": "Doppelgänger",
+    "DESCRIPTIONS": [
+      "This turn, your next #b%d #ynon-Noble #yPhantasm card(s) are played twice and exhausted."
+    ]
+  },
+  "${modID}:SunlightPower": {
+    "NAME": "Sunlight Battlefield",
+    "DESCRIPTIONS": [
+      "At the end of your turn, double your #yVigor. Whenever you play a Attack card, return #yVigor."
+    ]
+  },
+  "${modID}:NightlessCharismaPower": {
+    "NAME": "Nightless Charisma",
+    "DESCRIPTIONS": [
+      "At the start of your turn, put #b%1$s random Attacks from your draw pile into your hand and Upgrade it."
+    ]
+  },
+  "${modID}:ComeOnPower": {
+    "NAME": "Guts: Come On",
+    "DESCRIPTIONS": [
+      "The next time #yGuts triggered, gain #b%d #yRegen."
+    ]
+  },
+  "${modID}:SpringOfFirePower": {
+    "NAME": "Guts BUFF",
+    "DESCRIPTIONS": [
+      "When #yGuts triggered, gain #b%d%% #yNP #yDamage and remove all of your debuff."
+    ]
+  },
+  "${modID}:MonteCristoTreasurePower": {
+    "NAME": "Monte Cristo Treasure",
+    "DESCRIPTIONS": [
+      "Whenever you deal #yCritical damage, gain #yBlock equal to unblocked #yCritical damage dealt.",
+      "Whenever you deal #yCritical damage, gain #b%d times #yBlock equal to unblocked #yCritical damage dealt."
+    ]
+  },
+  "${modID}:CursePower": {
+    "NAME": "Evil Curse",
+    "DESCRIPTIONS": [
+      "At the start of turn, lose #b%1$s #yHP."
+    ]
+  },
+  "${modID}:AvalonPower": {
+    "NAME": "Avalon",
+    "DESCRIPTIONS": [
+      "At the end of your turn, remove #b%d of your debuff."
+    ]
+  },
+  "${modID}:AntiPurgeDefensePower": {
+    "NAME": "Anti-Purge Defense",
+    "DESCRIPTIONS": [
+      "Prevent the next time you would lose HP. When you Prevent, heal #b5 #yHP.",
+      "Prevent the next #b%d times you would lose HP. When you Prevent, heal #b5 #yHP."
+    ]
+  },
+  "${modID}:NPOverChargePower": {
+    "NAME": "Over Charge",
+    "DESCRIPTIONS": [
+      "Charges #yNoble #yPhantasm #b%d levels, up to #b%d levels. Lose all charges at the end of the turn."
+    ]
+  },
+  "${modID}:ChasmatisPower": {
+    "NAME": "Chasmatis",
+    "DESCRIPTIONS": [
+      "Whenever you gain #yEvil #yCurse, draw a card.",
+      "Whenever you gain #yEvil #yCurse, draw #b%d cards."
+    ]
+  },
+  "${modID}:HPRegenPower": {
+    "NAME": "Heal HP",
+    "DESCRIPTIONS": [
+      "At the start of turn, heal #b%d #yHP."
+    ]
+  },
+  "${modID}:DeathOfDeathPower": {
+    "NAME": "Abyss of Death",
+    "DESCRIPTIONS": [
+      "When #yGuts triggered, deal #yDouble #yDamage next turn."
+    ]
+  },
+  "${modID}:StarRegenPower": {
+    "NAME": "Gain Stars Every Turn",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b%d #yStars."
+    ]
+  },
+  "${modID}:AtTheWellPower": {
+    "NAME": "Sacrifice For Yggdrasil",
+    "DESCRIPTIONS": [
+      "Next turn, gain #b%1$s #yGuts, the next time #yGuts triggered draw #b3 cards and gain [E] [E] [E] . #rDie next turn."
+    ]
+  },
+  "${modID}:GutsAtTheWellPower": {
+    "NAME": "Sacrifice For Yggdrasil",
+    "DESCRIPTIONS": [
+      "The next time #yGuts triggered, draw #b%d cards and gain [E] #b%d times."
+    ]
+  },
+  "${modID}:SquireOfProphecyPower": {
+    "NAME": "Prayer for Rain",
+    "DESCRIPTIONS": [
+      "Whenever you lose the last [E] the first time this turn, gain [E] [E] .",
+      "Whenever you lose the last [E] the first time each turn for #b%d turns, gain [E] [E]."
+    ]
+  },
+  "${modID}:NoPrayerForRainPower": {
+    "NAME": "No Prayer for Rain",
+    "DESCRIPTIONS": [
+      "You cannot gain [E] [E] whenever you lose the last [E] the first time each turn."
+    ]
+  },
+  "${modID}:BeyondTheFurthestEndPower": {
+    "NAME": "Beyond Furthest End",
+    "DESCRIPTIONS": [
+      "At the end of this turn, ALL enemies lose #b1 #yStrength. Apply #b1 #yWeak to ALL enemies.",
+      "At the end of your turn, ALL enemies lose #b1 #yStrength. apply #b1 #yWeak to ALL enemies."
+    ]
+  },
+  "${modID}:EndOfADreamPower": {
+    "NAME": "End of A Dream",
+    "DESCRIPTIONS": [
+      "At the end of your turn,exhaust a random hand.",
+      "At the end of your turn,exhaust a hand."
+    ]
+  },
+  "${modID}:PowerUpBoostPower": {
+    "NAME": "Power Up Boost",
+    "DESCRIPTIONS": [
+      "#yNoble #yPhantasm Attack deal #b%d times damage."
+    ]
+  },
+  "${modID}:EternalSleepPower": {
+    "NAME": "Eternal Sleep",
+    "DESCRIPTIONS": [
+      "At the end of your turn, #rremove your first buff."
+    ]
+  },
+  "${modID}:CurseHarmonyPower": {
+    "NAME": "Curse of the Rabbitfolk",
+    "DESCRIPTIONS": [
+      "At the end of your turn, apply #b%d times #yEvil #yCurse #yPoison to a random enemy."
+    ]
+  },
+  "${modID}:EnergyRegenPower": {
+    "NAME": "Energy Regen",
+    "DESCRIPTIONS": [
+      "At the start of your turn, gain #b%d%% #yNP."
+    ]
+  },
+  "${modID}:EvasionPower": {
+    "NAME": "Evasion",
+    "DESCRIPTIONS": [
+      "Prevent the next time you would attacked.",
+      "Prevent the next #b%d times you would attacked."
+    ]
+  },
+  "${modID}:SchwarzwaldFalkePower": {
+    "NAME": "Schwarzwald Falke",
+    "DESCRIPTIONS": [
+      "Gain #b1 #yEvasion at the end of your next #b%1$s turns.",
+      "Gain #b1 #yEvasion at the end of your turn."
+    ]
+  },
+  "${modID}:MyFairSoldierPower": {
+    "NAME": "My Fair Soldier",
+    "DESCRIPTIONS": [
+      "Whenever you play a Power card, lose #b%1$s #yStrength and #yDexterity."
+    ]
+  },
+  "${modID}:DefenseUpPower": {
+    "NAME": "Defense Up",
+    "DESCRIPTIONS": [
+      "Reduce the next time #b%d damage taken."
+    ]
+  },
+  "${modID}:DefenseDownPower": {
+    "NAME": "Defense Down",
+    "DESCRIPTIONS": [
+      "Additional #b%d damage taken. At the end of its turn, reduce #b1."
+    ]
+  },
+  "${modID}:FifthFormPower": {
+    "NAME": "Fifth Form",
+    "DESCRIPTIONS": [
+      "Your Attack to an enemy is played twice this turn, but its decrease #b%d%% damage.",
+      "Your Attack to an enemy is played twice for #b%d turns, but its decrease #b%d%% damage."
+    ]
+  },
+  "${modID}:ElementaryPower": {
+    "NAME": "Elementary My Dear",
+    "DESCRIPTIONS": [
+      "At the start of your turn, remove all #yBlock and lose HP equal to #yBlock to ALL enemies, apply #b%d #yVulnerable to ALL enemies if them have #yBlock."
+    ]
+  },
+  "${modID}:InvincibilityPower": {
+    "NAME": "Invincibility",
+    "DESCRIPTIONS": [
+      "Prevent the next time you would attacked this turn.",
+      "Prevent the next #b%d times you would attacked this turn."
+    ]
+  },
+  "${modID}:InvincibilityTurnPower": {
+    "NAME": "Invincibility",
+    "DESCRIPTIONS": [
+      "Prevent you would attacked this turn.",
+      "Prevent you would attacked for #b%d turns."
+    ]
+  },
+  "${modID}:CurseEvilFormPower": {
+    "NAME": "Evil Curse Form",
+    "DESCRIPTIONS": [
+      "At the start of turn, gain #b%d #yEvil #yCurse."
+    ]
+  },
+  "${modID}:SevenBeastCrownsPower": {
+    "NAME": "Seven Beast Crowns",
+    "DESCRIPTIONS": [
+      "At the end of this turn, gain #b3 #yThorns, #b4 #yPlated #yArmor and #yRegen, [E] and draw 1 card each turn, #b1 #yIntangible and #b2 #yArtifact.",
+      "At the end of #b%d turns, gain #b3 #yThorns, #b4 #yPlated #yArmor and #yRegen, [E] and draw 1 card each turn, #b1 #yIntangible and #b2 #yArtifact."
+    ]
+  },
+  "${modID}:InsanityPower": {
+    "NAME": "Insanity",
+    "DESCRIPTIONS": [
+      "Whenever you play a Attack card, removes #b1 #yEvil #yCurse, gain #b1 #yStrength and #b%d%% #yNP if successfully removed."
+    ]
+  },
+  "${modID}:TaisuiSPower": {
+    "NAME": "Bloodstained Prince",
+    "DESCRIPTIONS": [
+      "When the enemy dies, you gain [E] #b%d times."
+    ]
+  },
+  "${modID}:WatersidePower": {
+    "NAME": "Waterside",
+    "DESCRIPTIONS": [
+      "At the start of for turn, you and all enemies gain #b%d #yBlock."
+    ]
+  },
+  "${modID}:AthnGablaPower": {
+    "NAME": "Ath nGabla",
+    "DESCRIPTIONS": [
+      "Whenever you lose HP, gain #yVigor equal to lose HP.",
+      "Whenever you lose HP, gain #yVigor #b%d times equal to lose HP."
+    ]
+  },
+  "${modID}:BlessingOfKurPower": {
+    "NAME": "Blessing of Kur",
+    "DESCRIPTIONS": [
+      "Your next #yKur #yKigal #yIrkalla gain additional buffs: gain #b3 #yStrength and #yArtifact."
+    ]
+  },
+  "${modID}:LivingFlamePower": {
+    "NAME": "Living Flame",
+    "DESCRIPTIONS": [
+      "Whenever you are #yattacked, apply #b%d #yCombust and #b1 #yDefense #yDown back."
+    ]
+  },
+  "${modID}:NPDamagePower": {
+    "NAME": "NP Damage",
+    "DESCRIPTIONS": [
+      "Increases #yNoble #yPhantasm attack damage by #b%d%% ."
+    ]
+  },
+  "${modID}:DazzlingMoonPower": {
+    "NAME": "Dazzling Moon",
+    "DESCRIPTIONS": [
+      "At the start of each turn, lose #b1 #yStrength and ALL enemies lose #b2 #yStrength for #b%d turns. Reverse your negative #yStrength and gain an equal amount of #yDexterity at the end."
+    ]
+  },
+  "${modID}:ChildrenHeroPower": {
+    "NAME": "Faceless Moon",
+    "DESCRIPTIONS": [
+      "#yRetain your hand and you cannot draw additional cards for #b%d turns.",
+      "#yRetain your hand and you cannot draw additional cards this turn."
+    ]
+  },
+  "${modID}:BurnDamagePower": {
+    "NAME": "Burn Damage",
+    "DESCRIPTIONS": [
+      "At the start of turn, lose #b%d HP."
+    ]
+  },
+  "${modID}:ArchetypeORTPower": {
+    "NAME": "Archetype ORT",
+    "DESCRIPTIONS": [
+      "Converts your #yPure #yCoordinate effect to gain #b1 #yAnti-Purge #yDefense. At the start of each turn, gain #b10 Stars and #b3%% NP."
+    ]
+  },
+  "${modID}:ExistenceOutsideDomainPower": {
+    "NAME": "Existence Outside the Domain",
+    "DESCRIPTIONS": [
+      "Next turn, gain #b%d #yVigor."
+    ]
+  },
+  "${modID}:CooldownPower": {
+    "NAME": "Cooldown...",
+    "DESCRIPTIONS": [
+      "You cannot play ",
+      " for #b%d turns."
+    ]
+  },
+  "${modID}:ReducePercentDamagePower": {
+    "NAME": "UnderDefence",
+    "DESCRIPTIONS": [
+      "Reduce #b%d%% Damage this turn."
+    ]
+  },
+  "${modID}:ItsInevitablePower": {
+    "NAME": "It's Inevitable",
+    "DESCRIPTIONS": [
+      "At the start of next turn, deal #b%1$s damage to ALL enemies.",
+      "At the start of next #b%1$s turn(s), deal #b%2$s damage to ALL enemies and increase #b%3$s damage."
+    ]
+  },
+  "${modID}:ManaBurstGemsPower": {
+    "NAME": "Mana Burst Gems",
+    "DESCRIPTIONS": [
+      "At the end of this turn, gain #b%d #yStrength."
+    ]
+  },
+  "${modID}:HeroicKingPower": {
+    "NAME": "Heroic King",
+    "DESCRIPTIONS": [
+      "Whenever you deal #yCritical damage, gain #b1 #yHeroic #yKing. Deal damage again for each #yHeroic #yKing."
+    ]
+  },
+  "${modID}:ForcedNPCardPower": {
+    "NAME": "Noble Phantasm Card",
+    "DESCRIPTIONS": [
+      "Whenever your NP is at or above #b100%, add a #y%s into your hand."
+    ]
+  },
+  "${modID}:QuickPerformancePower": {
+    "NAME": "Quick",
+    "DESCRIPTIONS": [
+      "Whenever you play a #gQuick card, gain #b%d #yStar."
+    ]
+  },
+  "${modID}:ArtsPerformancePower": {
+    "NAME": "Arts",
+    "DESCRIPTIONS": [
+      "Whenever you play a card, gain #b%d%% additional NP. Up to gain 5%% additional NP."
+    ]
+  },
+  "${modID}:BusterPerformancePower": {
+    "NAME": "Buster",
+    "DESCRIPTIONS": [
+      "#yAttack card: increases attack damage by #b%d, increases #yBlock gained by #b%d. At the start of each turn, reduce #b1."
+    ]
+  },
+  "${modID}:NPRatePower": {
+    "NAME": "NP Rate",
+    "DESCRIPTIONS": [
+      "Gain #b100%% additional NP this turn.",
+      "Gain #b100%% additional NP for #b%d turns."
+    ]
+  },
+  "${modID}:StarRatePower": {
+    "NAME": "Star Rate",
+    "DESCRIPTIONS": [
+      " Whenever you play a non-Attack cards this turn, gain #b%d #yStar."
+    ]
+  },
+  "${modID}:StarPower": {
+    "NAME": "Star",
+    "DESCRIPTIONS": [
+      "When you obtain #b10 #yStars, deal #b100%% additional #ynon-Noble #yPhantasm Attack damage and reduce #b10.",
+      "When you obtain #b10 #yStars, deal #b100%% additional #ynon-Noble #yPhantasm Attack damage and reduce #b10. Now you can deal #yCritical Damage!"
+    ]
+  },
+  "${modID}:CriticalDamageUpPower": {
+    "NAME": "Critical Damage Up",
+    "DESCRIPTIONS": [
+      "Increases #yCritical Damage by #b%d%% ."
+    ]
+  },
+  "${modID}:LoseCritDamagePower": {
+    "NAME": "Lose Critical Damage Up",
+    "DESCRIPTIONS": [
+      "Whenever you deal #yCritical damage, lose #b%d%% #yCritical."
+    ]
+  },
+  "${modID}:FragarachPower": {
+    "NAME": "Fragarach",
+    "DESCRIPTIONS": [
+      "When attacked, deals #b%d damage back and you gain #b10 Stars."
+    ]
+  },
+  "${modID}:TerrorPower": {
+    "NAME": "Terror",
+    "DESCRIPTIONS": [
+      "Has a #b%d%% chance to be #yStunned for 1 turn. Lasts #b%d turns."
+    ]
+  },
+  "${modID}:GoddessMetamorphosisBeastPower": {
+    "NAME": "Goddess Metamorphosis Beast",
+    "DESCRIPTIONS": [
+      "Whenever an Attack deals damage, apply #b%d #yPoison, #yEvil_Curse and #yCombust."
+    ]
+  },
+  "${modID}:MorningLarkPower": {
+    "NAME": "Morning Lark",
+    "DESCRIPTIONS": [
+      "Lose #b20 np next turn."
+    ]
+  },
+  "${modID}:MaxHPPower": {
+    "NAME": "Max HP",
+    "DESCRIPTIONS": [
+      "Raise your Max HP by #b%d this combat. At the end of combat, lose all raise."
+    ]
+  },
+  "${modID}:FacelessMoonPower": {
+    "NAME": "Equilibrium",
+    "DESCRIPTIONS": [
+      "#yRetain your hand this turn. Gain #b%d #yBlock for each #yRetain."
+    ]
+  },
+  "${modID}:MagicBulletPower": {
+    "NAME": "Magic Bullet",
+    "DESCRIPTIONS": [
+      "You have #b%d #yMagic #yBullet."
+    ]
+  },
+  "${modID}:SealNPPower": {
+    "NAME": "Seal NP",
+    "DESCRIPTIONS": [
+      "You cannot choose #yNoble #yPhantasm card for #b%d turn(s)."
+    ]
+  },
+  "${modID}:StarGainMonsterPower": {
+    "NAME": "Critical Attack!",
+    "DESCRIPTIONS": [
+      "The enemy deal #b100%% additional Attack damage and reduce #b10 #yStars."
+    ]
+  },
+  "${modID}:IgnoresInvincibilityPower": {
+    "NAME": "Ignores Invincibility",
+    "DESCRIPTIONS": [
+      "Next attack card deal #b%d times damage。"
+    ]
+  },
+  "${modID}:VSTerrorDamageUpPower": {
+    "NAME": "vs. Terror Damage +",
+    "DESCRIPTIONS": [
+      "You deal #b%d%% more damage to enemies with Terror this turn."
+    ]
+  },
+  "${modID}:IndomitablePower": {
+    "NAME": "Indomitable",
+    "DESCRIPTIONS": [
+      "When #yGuts trigger, Gain #b%d Strength。"
+    ]
+  },
+  "${modID}:NonStackableGutsPower": {
+    "NAME": "Guts",
+    "DESCRIPTIONS": [
+      "When you are about to be killed, survive and restore #b%d #yHP.",
+      "For the next #b%d times you are about to be killed, survive and restore #b%d #yHP."
+    ]
+  },
+  "${modID}:NonStackableEnergyRegenPower": {
+    "NAME": "NP Gain Per Turn",
+    "DESCRIPTIONS": [
+      "Gain #b%d%% #yNoble Phantasm Gauge at the start of each turn.",
+      "Lasts #b%d turns."
+    ]
+  },
+  "${modID}:LoseArtsPerformancePower": {
+    "NAME": "Lose NP Gain Boost",
+    "DESCRIPTIONS": [
+      "At the end of your turn, lose #b%d #yStrength."
+    ]
+  },
+  "${modID}:ViyViyViyPower": {
+    "NAME": "Viy",
+    "DESCRIPTIONS": [
+      "You lose #r%s at the end of combat."
+    ]
+  },
+  "${modID}:StarHunterPower": {
+    "NAME": "Star Hunter",
+    "DESCRIPTIONS": [
+      "For the next #b%d #yCriticals, increase #yCritical Damage by #b%d%% ."
+    ]
+  },
+  "${modID}:ForeignerPower": {
+    "NAME": "Starry Night",
+    "DESCRIPTIONS": [
+      "#g〔Foreigner〕 cards deal #b100% increased #yCritical Damage."
+    ]
+  },
+  "${modID}:DeathChancePower": {
+    "NAME": "Death Chance",
+    "DESCRIPTIONS": [
+      "When HP below #b%d , #rdie."
+    ]
+  },
+  "${modID}:PursuerOfLovePower": {
+    "NAME": "Pursue",
+    "DESCRIPTIONS": [
+      "Receive #b25% more damage from #yAttacks for this turn.",
+      "Receive #b25%% more damage from #yAttacks for #b%d turns."
+    ]
+  },
+  "${modID}:BusterCardPower": {
+    "NAME": "Buster",
+    "DESCRIPTIONS": [
+      "#yAttack card: Increases attack damage by #b%d, increases #yBlock gained by #b%d."
+    ]
+  },
+  "${modID}:ArtsCardPower": {
+    "NAME": "Arts",
+    "DESCRIPTIONS": [
+      "Whenever you play a #ySkill card, gain #b%d%% additional #yNP."
+    ]
+  },
+  "${modID}:QuickCardPower": {
+    "NAME": "Quick",
+    "DESCRIPTIONS": [
+      "Whenever you play a #yPower card, gain #b%d #yStar."
+    ]
+  },
+  "${modID}:FoulWeatherPower": {
+    "NAME": "Foul Weather",
+    "DESCRIPTIONS": [
+      "Reduce #b%d%% damage taken."
+    ]
+  },
+  "${modID}:TaintedCursePower": {
+    "NAME": "Tainted Curse",
+    "DESCRIPTIONS": [
+      "Reduce #b50% damage taken. Whenever it is #yattacked, apply #b1 #yEvil #yCurse to you."
+    ]
+  },
+  "${modID}:PowerofGrudgePower": {
+    "NAME": "Power of Grudge",
+    "DESCRIPTIONS": [
+      "This enemy's attack damage and the damage it takes both increase by #b1 for each #yEvil #yCurse."
+    ]
+  },
+  "${modID}:CurseCondensingPower": {
+    "NAME": "Curse Condensing",
+    "DESCRIPTIONS": [
+      "After the enemy's next action conclude, you will absorb all #yEvil #yCurses.",
+      "After the enemy's next #b%d actions concludes, you will absorb all #yEvil #yCurses."
+    ]
+  },
+  "${modID}:FaerieKnightPower": {
+    "NAME": "Faerie Knight",
+    "DESCRIPTIONS": [
+      "Your next #yCamelot gain additional buffs: gain #b5 #yArtifact."
+    ]
+  },
+  "${modID}:CooldownFgoPower": {
+    "NAME": "Cooldown",
+    "DESCRIPTIONS": [
+      "%s has no effect but to reduce 1 turn, exist #b%d turns."
+    ]
+  },
+  "${modID}:FaeQueenPower": {
+    "NAME": "Fae Queen",
+    "DESCRIPTIONS": [
+      "1.At the end of her turn, remove #b1 debuff. NL 2.Activate #yCharisma #yof #yDesire once every #b3 turns, she gain #b2 #yStrength and you gain #b1 #yVulnerable.",
+      "It is currently the #b%dth turn.",
+      "At the end of this turn, #rActivate #rCharisma #rof #rDesire."
+    ]
+  },
+  "${modID}:OrkneyPower": {
+    "NAME": "O bell of Orkney!",
+    "DESCRIPTIONS": [
+      "At the end of her for #b%d turns, you gain #b1 #yWeak, add #b2 *Dazed into your discard pile."
+    ]
+  },
+  "${modID}:NowStormPower": {
+    "NAME": "Now this is a storm.",
+    "DESCRIPTIONS": [
+      "1.At the end of her turn, she gain #b1 #yStrength and #yThorns. NL 2.Each of her attack intentions will remove one of your buffs."
+    ]
+  },
+  "${modID}:ProphesizedChildPower": {
+    "NAME": "Prophesized Child",
+    "DESCRIPTIONS": [
+      "Activate #yCharisma #yof #yHope once every #b3 turns, you gain #b2 #yStrength and #b30% #yNP.",
+      "It is currently the #b%dth turn.",
+      "At the end of this turn, #yActivate #yCharisma #yrof #yHope."
+    ]
+  },
+  "${modID}:CurseDecayedFleshPower": {
+    "NAME": "Curse Decayed Flesh",
+    "DESCRIPTIONS": [
+      "#yCernunnos reduces attack damage it takes by #b10% and increases its attack damage by #b10% for each stack of #yEvil #yCurses it has.",
+      " NL Whenever #yCernunnos is attacked, if it has #yEvil #yCurses, it removes #b1 #yEvil #yCurses, heals #b10 HP, and you gain #b1 #yVulnerable and #yEvil #yCurses."
+    ]
+  },
+  "${modID}:GainsCurseLayerPower": {
+    "NAME": "Gains Curse Layer",
+    "DESCRIPTIONS": [
+      "At the end of each turn, #yCernunnos gain #b3 #yEvil #yCurses. NL Whenever #yCernunnos attack, gain #b1 #yEvil #yCurses."
+    ]
+  },
+  "${modID}:WorldsEndFlowerGardenPower": {
+    "NAME": "World's End Flower Garden",
+    "DESCRIPTIONS": [
+      "Whenever you deal #yCritical damage, gain #b%d%% #yNP."
+    ]
+  },
+  "${modID}:NPRegenPower": {
+    "NAME": "NP Regen",
+    "DESCRIPTIONS": [
+      "At the start of each turn, gain #b%d%% #yNP."
+    ]
+  },
+  "${modID}:MindEyePower": {
+    "NAME": "Mind's Eye",
+    "DESCRIPTIONS": [
+      "Starts with #b%d stacks. Whenever the player plays an attack card, gain #b%d Block."
+    ]
+  },
+  "${modID}:UnlimitedBladeWorksPower": {
+    "NAME": "Unlimited Blade Works",
+    "DESCRIPTIONS": [
+      "Whenever the player plays an attack card, they take #b%d damage at the end of the turn."
+    ]
+  }
+}
